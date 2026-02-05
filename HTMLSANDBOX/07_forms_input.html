@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forms & Input</title>
+</head>
+<body>
+  <form action="process.php">
+
+    <!-- Input Text -->
+    <div>
+      <label for="name">Name</label><br>
+      <input type="text" name="name" id="name" value="Joe Dowin...">
+    </div>
+
+    <!-- Input Email -->
+    <div>
+      <label for="email">Email</label><br>
+      <input type="email" name="email" id="email" placeholder="Enter your Email">
+    </div>
+
+    <!-- Input Number -->
+    <div>
+      <label for="age">Age</label><br>
+      <input type="number" name="age" id="age">
+    </div>
+
+    <!-- Select/option -->
+    <div>
+      <label for="sex">Sex</label><br>
+      <select name="sex" id="sex">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="skip" selected>Rather not say</option>
+      </select>
+    </div>
+
+    <!-- Input Radio -->
+    <div>
+      <label for="classification">Classification</label>
+      <input type="radio" name="normal" id="classification">Normal
+      <input type="radio" name="standard" id="classification" checked>Standard
+      <input type="radio" name="executive" id="classification">Executive
+    </div>
+
+    <!-- Input CheckBox -->
+    <div>
+      <label for="hobby">Hobby</label>
+      <input type="checkbox" name="bike" id="hobby">bike
+      <input type="checkbox" name="car" id="hobby" checked>Car
+      <input type="checkbox" name="boat" id="hobby">Boat
+    </div>
+
+    <!-- Input Submit -->
+    <input type="submit">
+
+    <!-- Button Submit -->
+    <button type="submit">Submit</button>
+
+    <!-- Button Reset -->
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

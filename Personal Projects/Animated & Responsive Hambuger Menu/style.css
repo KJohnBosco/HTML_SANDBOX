@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: url(./blog\ \(4\).jpg) no-repeat center center/cover;
+}
+
+.main-container {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    position: relative;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    transform: scale(0);
+    transition: all 1s ease-in-out;
+}
+
+.menu ul li {
+    list-style: none;
+    padding-bottom: 20px;
+}
+
+.menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.3rem;
+    transition: all 1s ease;
+}
+
+.menu ul li a:hover {
+    color: #ffa500;
+    border-bottom: 1px solid #fff;
+}
+
+/* Menu Icon */
+#icon {
+    min-height: 50px;
+    min-width: 50px;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.toggler {
+    position: absolute;
+    top: 0;
+    left: 0;
+    cursor: pointer;
+    height: 45px;
+    width: 45px;
+    z-index: 2;
+    opacity: 0;
+}
+
+.menu-icon-wraper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: 1s ease-in-out;
+}
+
+.menu-icon-wraper .bar {
+    width: 100%;
+    height: 2px;
+    background: #fff;
+    position: relative;
+}
+
+.menu-icon-wraper .bar::after,
+.menu-icon-wraper .bar::before {
+    content: '';
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    top: -10px;
+    background-color: inherit;
+    transition: 1s ease-in-out;
+}
+
+.menu-icon-wraper .bar::after {
+    top: 10px;
+}
+
+/* Display Menu */
+
+.main-container .toggler:checked~.menu {
+    transform: scale(1);
+}
+
+/* Rotate the before and after to make a cross */
+.main-container .toggler:checked+#icon>.menu-icon-wraper>.bar::after,
+.main-container .toggler:checked+#icon>.menu-icon-wraper>.bar::before {
+    top: 0;
+    transform: rotate(90deg);
+}
+
+/* Rotate to make an 'X' */
+.main-container .toggler:checked+#icon>.menu-icon-wraper {
+    transform: rotate(225deg);
+}

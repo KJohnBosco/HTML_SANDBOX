@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vh & Vw Units</title>
+  <style>
+    *{
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    header{
+      background: #333 url("./images/stars.jpg") no-repeat center center/cover;
+      color: #000066;
+      height: 100vh;
+      text-align: center;
+      padding: 2rem;
+      padding-top: 15rem;
+    }
+
+    header h1{
+      font-size: 3rem;
+    }
+
+    header p{
+      margin: 1rem 0;
+    }
+
+    .btn{
+      display: block;
+      text-decoration: none;
+      background-color: #f4f4f4;
+      padding: 0.75rem 2rem;
+    }
+
+    section{
+      padding: 2rem;
+    }
+
+    @media(max-height: 450px){
+      header{
+        padding-top: 5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome To Our Website</h1>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet fuga perferendis in facilis quae eius delectus. Asperiores a hic voluptas?</p>
+    <a class="btn" href="#">Find Out More</a>
+  </header>
+
+  <section>
+    <h3>About Our Company</h3>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi impedit, quae rem ut quis quam porro placeat tempore cum unde odio at? Consectetur, quisquam voluptatum in dolor error incidunt sit exercitationem ad. Deleniti vitae cum optio. Quam laboriosam, temporibus aspernatur consectetur repellat veritatis voluptas recusandae veniam aliquid, dolores corrupti voluptatibus.</p>
+  </section>
+</body>
+</html>

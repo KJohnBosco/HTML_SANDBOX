@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test File</title>
+  <style>
+    /* NOTE: The arrangement of the styles affects the different styles taking action on the same element */
+    /* In this way the styles found below the first styles will take effect */
+    /* BUT in the same way, the .class styles will over-ride the element selector styles despite their position */
+    /* E.g. This .hello over-rides the blue color of the h1 selector */
+
+    /* So, if you want to keep the element selector styles unover-riden, then add !important at the end in the style as below */
+
+    .hello{
+      color: red;
+      
+      /* Avoid Negative margins */
+      margin-top: 30px; 
+    }
+
+    h1{
+      /* display: none; */
+      /* visibility: hidden; */
+      color: blue !important;
+
+    }
+  </style>
+</head>
+<body>
+  <h1 class="hello">Sucessful!</h1>
+  <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus ea aspernatur aperiam dignissimos facilis ratione esse commodi, necessitatibus iusto aliquid!</p>
+</body>
+</html>

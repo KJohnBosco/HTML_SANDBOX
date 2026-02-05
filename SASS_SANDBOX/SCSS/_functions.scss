@@ -1,0 +1,24 @@
+// Set Text Color
+@function set-text-color($bg-color) {
+    @if(lightness($bg-color) > 50) {
+        @return #000;
+    }
+
+    @else {
+        @return #fff;
+    }
+}
+
+// Transform Mixin
+@mixin transfrom($property) {
+    --webkit-transform: $property;
+    --ms-transform: $property;
+    transform: $property;
+}
+
+// Center
+@mixin center($align){
+    align-items: $align;
+    justify-content: $align;
+    text-align: $align;
+}

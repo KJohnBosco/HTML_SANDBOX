@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The is the first sample of a Menu">
+    <meta name="keywords" content="menu, menus, navigation menus">
+    <title>NavBar | Menu | Design 1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        #NavBar {
+            list-style: none;
+            margin: 5px 10px;
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        #NavBar li {
+            float: left;
+        }
+
+        #NavBar li a {
+            display: block;
+            color: #fff;
+            padding: 10px 15px;
+            background-color: blue;
+        }
+
+        #NavBar li a:hover {
+            background-color: rgba(0, 0, 200, 1);
+        }
+
+        .clr {
+            clear: both;
+        }
+
+        #Menu {
+            width: 500px;
+            padding: 25px;
+            /* background-color: #cccccc38; */
+            margin: 20px;
+            border-radius: 10px;
+            border: 2px solid #ccc;
+        }
+
+        .MenuItem {
+            display: block;
+            padding: 15px 25px;
+            text-align: center;
+        }
+
+        #Menu .MenuItem:hover {
+            color: #ff0145;
+            border-bottom: 1px solid #cccccc54;
+            background-color: #cccccc11;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul id="NavBar">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="clr"></div>
+
+    <div id="Menu">
+        <a href="#" class="MenuItem">Home</a>
+        <a href="#" class="MenuItem">About</a>
+        <a href="#" class="MenuItem">Services</a>
+        <a href="#" class="MenuItem">Contact</a>
+    </div>
+</body>
+
+</html>

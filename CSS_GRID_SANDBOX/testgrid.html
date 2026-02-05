@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 5fr;
+        }
+
+        .majorSection {
+            min-height: 100vh;
+        }
+
+        #sideMenu {
+            background-color: rgba(0, 0, 50, 1);
+        }
+
+        #main {
+            background-color: rgba(0, 150, 0, 1);
+            display: grid;
+            grid-template-rows: 1fr 4fr;
+        }
+
+        #sectionHeader {
+            text-align: center;
+            color: #fff;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #sectionHeader ul {
+            list-style: none;
+            display: block;
+            margin-top: 10px;
+            width: 120vw;
+        }
+
+        #sectionHeader ul li {
+            display: inline-block;
+            min-width: 100px;
+            background-color: rgba(0, 255, 255, 0.1);
+            margin: 2px 15px;
+            border-radius: 5px;
+            border: 2px solid #fff;
+
+        }
+
+        #main-content {
+            background-color: #fff;
+            display: grid;
+            grid-template-columns: 2fr 2fr 2fr 2fr;
+            grid-gap: 5px;
+            padding: 10px;
+        }
+
+        .item {
+            color: #000;
+            background-color: rgba(255, 255, 200, 1);
+            display: grid;
+            grid-template-rows: 3fr 1fr;
+        }
+
+        .item img {
+            width: 100%;
+        }
+
+        .item .itemDetails {
+            display: grid;
+            grid-template-columns: 2fr 2fr;
+            padding: 5px;
+        }
+
+        .itemDetails .details h3 {
+            font-size: 1rem;
+        }
+
+        .itemDetails .details p {
+            font-size: 0.8rem;
+        }
+
+        .itemDetails .btns {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .itemDetails .btns button {
+            padding: 3px 15px;
+            background-color: transparent;
+            border-radius: 5px;
+            border-color: #ccc;
+            color: #333;
+            transition: all 0.6s ease-in-out;
+        }
+
+        .itemDetails .btns button:hover {
+            color: #fff;
+            background-color: blue;
+            box-shadow: 0 3px 5px #000;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="container">
+        <section id="sideMenu" class="majorSection">
+
+        </section>
+        <section id="main" class="majorSection">
+            <section id="sectionHeader">
+                <h1>Section Heading</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, mollitia?</p>
+                <div class="filters">
+                    <ul>
+                        <li>Filter 1</li>
+                        <li>Filter 2</li>
+                        <li>Filter 3</li>
+                        <li>Filter 4</li>
+                        <li>Filter 5</li>
+                        <li>Filter 6</li>
+                        <li>Filter 7</li>
+                        <li>Filter 8</li>
+                        <li>Filter 9</li>
+                        <li>Filter 10</li>
+                    </ul>
+                </div>
+            </section>
+            <section id="main-content">
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="img.jpeg" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="" alt="image">
+                    <div class="itemDetails">
+                        <div class="details">
+                            <h3>Item Name</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                        <div class="btns">
+                            <button>Buy</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </section>
+</body>
+
+</html>

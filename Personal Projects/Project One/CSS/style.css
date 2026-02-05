@@ -1,0 +1,333 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body{
+  background: hsl(240, 100%, 50%);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a{
+  text-decoration: none;
+}
+
+/* Utilities */
+.clr{
+  clear: both;
+}
+
+.hLight{
+  display: inline-block;
+  background-color: blue;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #f4f4f4;
+}
+
+.hDark{
+  background-color: #000066;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #ff8f66;
+  box-shadow: 0 2px 5px #000066;
+}
+
+.hPro{
+  display: block;
+  color: #fff;
+  margin: 50px 0;
+  border-radius: 5px;
+  padding: 5px 20px;
+  font-weight: 600;
+  background: transparent;
+  border-bottom: 2px solid #000066;
+  transition: 600ms ease-in-out;
+  box-shadow: 0 2px 5px #000066;
+}
+
+.StitlesLight{
+  padding: 10px 5px;
+  border-radius: 5px;
+  margin: 20px 0;
+  background-color: #f4f4f4;
+  min-width: fit-content;
+  max-width: 450px;
+  box-shadow: 0 5px 5px #000066;
+}
+
+.StitlesDark{
+  padding: 10px 5px;
+  border-radius: 5px;
+  margin: 20px 0;
+  background-color: #000066;
+  min-width: fit-content;
+  max-width: 450px;
+  box-shadow: 0 5px 5px #ff8f66;
+}
+
+.SheadingsDark{
+  color: #000066;
+  font-weight: 800;
+  font-size: 2em;
+}
+
+.SheadingsLight{
+  color: #ff8f66;
+  font-weight: 800;
+  font-size: 2em;
+}
+
+.btn{
+  display: block;
+  color: #333;
+  margin: 50px 0;
+  border-radius: 5px;
+  padding: 5px 20px;
+  font-size: 24px;
+  font-weight: 600;
+  background: transparent;
+  border-bottom: 2px solid #000066;
+  transition: 600ms ease-in-out;
+  box-shadow: 0 2px 5px #000066;
+}
+
+.btn:hover{
+  box-shadow: 0 5px 5px #000066;
+  background: #000066;
+  color: #f4f4f4;
+}
+
+.container{
+  height: 100%;
+}
+
+/* Header */
+
+#header{
+  height: 100vh;
+  border-bottom: 5px solid hsl(0, 0%, 100%, 50%);
+}
+
+/* Nav Bar */
+#navbar{
+  position: absolute;
+  width: 100%;
+  padding: 5px 25px;
+  background-color: hsl(0, 0%, 96%);
+}
+
+#navleft{
+  float: left;
+}
+
+#navleft img{
+  float: left;
+  width: 40px;
+  border-radius: 50%;
+  border: 2px solid #000066;
+  margin-right: 10px;
+}
+
+#navleft h1{
+  float: left;
+  color: #000066;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+#navright{
+  float: right;
+}
+
+#navright ul li{
+  float: left;
+  list-style: none;
+}
+
+#navright ul li a{
+  display: block;
+  height: 100%;
+  list-style: none;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 5px;
+  font-weight: 600;
+  box-shadow: 0 2px 1px hsl(240, 100%, 20%, 40%);
+  border-bottom: 1px solid #000066;
+  transition: 600ms ease-in-out;
+}
+
+#navright ul li a:hover{
+  color: #fff;
+  background-color: #000066;
+  box-shadow: 0 2px 5px hsl(240, 100%, 20%);
+}
+
+#leftCard{
+  height: 100%;
+  float: left;
+  width: 50%;
+  justify-items: center;
+  background-color: #000066;
+  border-right: 5px dashed hsl(240, 100%, 20%, 10%);
+}
+
+#leftCard p{
+  font-size: 22px;
+  margin-top: 50px;
+  box-shadow: none !important;
+}
+
+#leftCard img{
+  width: 100%;
+  padding-top: 100px;
+  opacity: 0.8;
+}
+
+#header #rightCard{
+  height: 100%;
+  float: right;
+  width: 50%;
+  justify-items: center;
+}
+
+#rightCard h1{
+  margin-top: 150px;
+  font-size: 5rem;
+  text-align: center;
+}
+
+/* TTT Navigator */
+#TTTN{
+  position: fixed;
+  margin: 10px;
+  bottom: 0;
+  right: 0;
+}
+
+#TTTN img{
+  border-radius: 50%;
+  width: 2rem;
+  margin: 5px;
+  transition: 200ms ease-in-out;
+  box-shadow: 0 0 10px black;
+}
+
+#TTTN img:hover{
+  width: 2.5rem;
+  margin: 0;
+  border: 1px solid #000066;
+  box-shadow: 0 0 15px #000066;
+}
+
+/* Main Container */
+#main{
+  background: url('../images/Codebg.png') no-repeat center center/cover fixed;
+  padding: 20px;
+  padding-top: 50px;
+}
+
+/* Learning Cards */
+.learning-cards-container{
+  height: fit-content;
+}
+
+.learning-card{
+  min-height: 100%;
+  padding: 20px;
+  border-radius: 5px;
+  border: 2px solid #ff8f66;
+  background-color: #f4f4f4;
+  margin-bottom: 20px;
+}
+
+.cardHead a{
+  float: right;
+  margin: 0;
+  box-shadow: 0 1px 5px #000066;
+}
+
+.cardHead h3{
+  float: left;
+  width: 80%;
+}
+
+.learning-card-header{
+  font-size: 24px;
+  margin: 0 0 20px 0;
+}
+
+.learning-card-contents{
+  min-height: 100%;
+}
+
+.leftCard{
+  display: block;
+  float: left;
+  width: 50%;
+  border-radius: 5px;
+  padding: 10px 20px;
+  min-height: 300px;
+  background-color: #000066;
+  box-shadow: 0 3px 5px #333;
+}
+
+.leftCard p{
+  color: #f4f4f4;
+  font-size: 20px;
+}
+
+.rightCard{
+  float: right;
+  width: 45%;
+  border-radius: 5px;
+  padding: 15px 30px;
+  justify-items: center;
+  background-color: #000066;
+  box-shadow: 0 3px 5px #333;
+}
+
+.rightCard code{
+  display: block;
+  min-width: fit-content;
+  padding: 15px;
+  border-radius: 5px;
+  max-width: 400px;
+  font-size: 16px;
+  transition: 600ms ease-in-out;
+  background-color: hsl(240, 100%, 25%);
+}
+
+.rightCard code:hover{
+  color: #f4f4f4;
+  box-shadow: 0 5px 5px #f4f4f4;
+}
+
+.rightCard .action-buttons button{
+  display: inline-block;
+  margin: 0;
+  font-size: 16px;
+  border-color: #ff8f66;
+}
+
+.rightCard .action-buttons button:hover{
+  border-color: #f4f4f4;
+}
+
+footer{
+  background-color: black;
+  color: #fff;
+  height: 50px;
+  padding: 22px;
+}
+
+footer p{
+  text-align: center;
+}
+
+footer p a{
+  color: #ff8f66;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Shadows</title>
+    <style>
+        h1 {
+            font-size: 2rem;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1.A {
+            /* h-shadow | v-shadow | color */
+            text-shadow: .2rem .2rem steelblue;
+        }
+
+        h1.B {
+            /* h-shadow | v-shadow | Blur | color */
+            text-shadow: .2rem .2rem .7rem steelblue;
+        }
+
+        /* White Text */
+        h1.C {
+            color: #fff;
+            text-shadow: .2rem .2rem 1rem steelblue;
+        }
+
+        h1.D {
+            text-shadow: -0.2rem -0.2rem .7rem steelblue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="A">Welcome to my course</h1>
+    <h1 class="B">Welcome to my course</h1>
+    <h1 class="C">Welcome to my course</h1>
+    <h1 class="D">Welcome to my course</h1>
+</body>
+
+</html>

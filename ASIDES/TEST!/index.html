@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout</title>
+  <style>
+    *{
+      box-sizing: border-box;
+    }
+
+    body{
+      background-color: #333;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    #container{
+      margin: 30px auto;
+      max-width: 400px;
+      padding: 15px;
+    }
+
+    #wrap{
+      background-color: #fff;
+      border-radius: 6px;
+      padding: 10px;
+    }
+
+    .wrap-group{
+      margin: 15px 0;
+      width: 100%;
+    }
+
+    .wrap-group label{
+      display: block;
+    }
+
+    .wrap-group input{
+      width: 100%;
+      font-size: 14px;
+      padding: 5px;
+      border-radius: 5px;
+      border: 1px solid #ddd;
+    }
+
+    .wrap-group input:hover{
+      background-color: #f4f4f4;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="wrap">
+      <div class="wrap-group">
+        <label>Labels</label>
+        <input type="text">
+      </div>
+      <div class="wrap-group">
+        <label>Labels</label>
+        <input type="text">
+      </div>
+      <div class="wrap-group">
+        <label>Labels</label>
+        <input type="text">
+      </div>
+      <div class="wrap-group">
+        <label>Labels</label>
+        <input type="text">
+      </div>
+      <div class="wrap-group">
+        <label>Labels</label>
+        <input type="text">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
